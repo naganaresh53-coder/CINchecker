@@ -81,3 +81,28 @@
 > Thank you for watching — I'm Naga Naresh, and I'd love your feedback on CIN Checker!"
 
 *Screen action:* Resize browser or toggle DevTools mobile viewport, open mobile menu, then return to homepage and conclude.
+
+---
+
+## Recording & Upload Instructions
+
+### Recommended Setup
+- **Resolution:** `1920×1080` (1080p) or `1280×720` (720p), landscape, zoomed to 100% browser scale.
+- **Audio:** Clear microphone in a quiet room (check input level with a 10-second test clip first).
+- **Privacy Check:** Close unrelated browser tabs, hide bookmarks bar, mute desktop notifications, and ensure no API keys or personal emails appear on screen.
+- **App to Show:** Record against your **live deployed Render URL** once deployed so evaluators see the public app working end to end.
+
+### Recording Options (Windows)
+1. **Loom (fastest — records + hosts link in one step):**
+   - Install Loom Desktop or the Chrome extension → choose **Screen + Audio** → record for 3–5 minutes → stop to get a shareable link automatically.
+2. **OBS Studio (best quality, free):**
+   - Add **Display Capture** (or **Window Capture**) + **Mic/Aux Audio** → click **Start Recording** → saves `.mp4` locally.
+3. **Windows Snipping Tool / Xbox Game Bar (`Win + G`):**
+   - Built into Windows 11/10 for quick screen + mic capture saved to `Videos\Captures`.
+
+### Upload & Verification
+- **YouTube (Recommended):** Go to YouTube Studio → **Create → Upload videos** → set Visibility to **Unlisted** (so anyone with the link can watch without logging in) → copy the final `youtu.be/...` or `youtube.com/watch?v=...` link.
+- **Google Drive alternative:** Upload `.mp4` → click **Share → Anyone with the link (Viewer)** → copy the link.
+- **Verify before submitting:** Open the video link in an **Incognito / Private window** and confirm both video and audio play cleanly from start to finish.
+- **Do not claim a video exists until it has actually been recorded, uploaded, and verified.**
+
